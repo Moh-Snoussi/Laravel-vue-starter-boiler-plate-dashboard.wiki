@@ -24,14 +24,14 @@ resources/views/welcome.blade.php, its logic and components lives on resources/v
 
 
 to install execute the following commands 
-#get the data on your mahine
-git clone https://github.com/Moh-Snoussi/Automated_Teller_Machine
+get the data on your mahine
+#git clone https://github.com/Moh-Snoussi/Automated_Teller_Machine
 
-#install php dependencies 
-composer install
+install php dependencies 
+#composer install
 
-#install java-script dependencies (node)
-npm install
+install java-script dependencies (node)
+#npm install
 
 rename env.example on the root directory to .env
 
@@ -46,6 +46,6 @@ setup Laravel
 
 then run the following commands:
 
-php artisan migrate:fresh
+#php artisan migrate:fresh
 
-php artisan passport:install
+#php artisan passport:install
