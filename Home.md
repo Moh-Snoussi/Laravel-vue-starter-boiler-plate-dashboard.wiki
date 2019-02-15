@@ -1,33 +1,25 @@
-Welcome to the Automated_Teller_Machine wiki!
+### Welcome to the Automated_Teller_Machine wiki!
 
 This is a project in progress we will be building a  basic SPA with stateless authentication uses JWT. user can also login with google, facebook or github,they can register with name and email , then they get an email with card code, PIN and a confirmation button, as soon as they confirm we direct them to login site where they can login with the card number and the pin. if authenticated they land on a dashboard.
 
-the class associated with this work is on app/Notification/SignupActivate.php that get called by app/http/controllers/AuthController.php
+the class associated with the authentication and email verification lives on:
+>app/Http/controllers/AuthController.php.
 
-Implemented as well a validation against brute force attack where we block login attempts if there was 8 failed login attempt in three minuets.
+the class associated with the email sending is on:
+>app/Notification/SignupActivate.php
 
-the front end is with vuejs its entry point is on resources/views/welcome.blade.php, its logic and components lives on resources/views/js/App.js.
 
-to install execute the following commands get the data on your mahine #git clone https://github.com/Moh-Snoussi/Automated_Teller_Machine
+as well a validation against brute force attack where we block login attempts if there was 8 failed login attempt in three minuets, you find with other very important app logic on router on:
 
-#cd Automated_Teller_Machine
+>routes/api.php
 
-install php dependencies #composer install
+and
+>routes/web.php
 
-install java-script dependencies (node) #npm install
+the front end entry point is on: 
+>resources/views/welcome.blade.php, 
 
-rename env.example on the root directory to .env
+its logic and components lives on 
+>resources/js/App.js.
 
-edit the new .env and enter your : data base information email client informtion you can get for free from https://mailtrap.io (optional)for the login with google,facebook or github we need get auoth credential from providers platform.
-
-at this point you should have your database ready
-
-setup Laravel
-
-then run the following commands:
-
-#php artisan migrate:fresh
-
-#php artisan passport:instal
-finaly
-#php artisan serve
+to install please refer to the README.md
