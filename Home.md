@@ -1,4 +1,4 @@
-### Welcome to the Automated_Teller_Machine wiki!
+### Welcome to the Laravel-vue-starter-boiler-plate-dashboard wiki!
 
 This is a project in progress we will be building a  basic SPA with stateless authentication uses JWT. user can also login with google, facebook or github,they can register with name and email , then they get an email with card code, PIN and a confirmation button, as soon as they confirm we direct them to login site where they can login with the card number and the pin. if authenticated they land on a dashboard.
 
